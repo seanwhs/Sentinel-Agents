@@ -14,9 +14,15 @@ const BOOK_META: Record<string, { pdf: string; label: string }> = {
   "companion-workbook": { pdf: "content/books/companion-workbook.pdf", label: "Companion Workbook" },
 };
 
+/** Short route names (/books/main, /books/workbook) -> content file slugs. */
+const SLUG_ALIASES: Record<string, string> = {
+  main: "main-book",
+  workbook: "companion-workbook",
+};
+
 export default function BookPage() {
   const { slug: rawSlug } = useParams();
-  const slug = rawSlug === "main" ? "main-book" : rawSlug ?? "main-book";
+  const slug = SLUG_ALIASES[rawSlug ?? ""] ?? rawSlug ?? "main-book";
   const [book, setBook] = useState<Book | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [activeId, setActiveId] = useState<string>("");
@@ -55,7 +61,7 @@ export default function BookPage() {
       <div className="mx-auto max-w-xl px-6 py-24 text-center">
         <p className="text-lg text-red-300">Could not load the book content: {error}</p>
         <p className="mt-2 text-sm text-ink-300">
-          Check that <code className="text-cyan-glow">public{contentUrl("content/books")}</code> exists in the deployed site.
+          Check that <code className="text-cyan-glow">website/public/content/books/{slug}.json</code> exists in the deployed site.
         </p>
       </div>
     );

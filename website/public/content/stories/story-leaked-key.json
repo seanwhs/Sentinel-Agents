@@ -1,0 +1,25 @@
+{
+  "id": "story-leaked-key",
+  "title": "Forty-Three Minutes: The Leaked API Key",
+  "setting": "Meridian Logistics SOC \u00b7 sample war story",
+  "relatedChapter": "Chapter 7 \u2014 Response Automation and Human-in-the-Loop",
+  "body": [
+    {
+      "heading": "The paste that traveled",
+      "text": "A developer debugging a monitoring job pastes a live API key into the application log \u2014 which ships to the SIEM. The Intel Agent's secret-scan enrichment flags the key shape within minutes; the Triage Agent confirms from the vault that the key is active and scoped to the orders database, with legitimate traffic as recent as 43 minutes ago."
+    },
+    {
+      "heading": "The evidence pack, the gate, the three-minute approval",
+      "text": "The agent proposes PB-KEY-ROTATION: issue replacement key, revoke original with 300s grace, open the appsec follow-up. The pack shows scope, last-use, and rollback. The on-call analyst approves in three minutes and adds one line: rotate the staging key too. Total exposure window: under fifteen minutes."
+    },
+    {
+      "heading": "What made the speed safe",
+      "text": "Nothing was improvised. The playbook existed, was rehearsed in the twin (SCN-KEY-001), carried rollback notes, and the approval gate rendered the asymmetry \u2014 wrong approval cost minutes of rotation, wrong refusal cost an exposed key. Speed came from preparation, not autonomy."
+    }
+  ],
+  "lessons": [
+    "Evidence packs make approval fast because they make judgment informed \u2014 not because they make it optional.",
+    "Rehearsed playbooks with rollback notes are what allow L3 speed with L3 safety.",
+    "The audit log recorded every step including the human's extra request \u2014 which became the next eval case."
+  ]
+}

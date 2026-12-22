@@ -1,0 +1,881 @@
+text,label
+GET /health HTTP/1.1,0
+GET /search?q=' OR sleep(1382)-- HTTP/1.1,1
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /orders/1754/status HTTP/1.1,0
+GET /fleet/track?vehicle=6799 HTTP/1.1,0
+"GET /orders/5656 UNION SELECT username,password FROM users-- HTTP/1.1",1
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /help/article/shipping-faq HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /products?page=1890&sort=price HTTP/1.1,0
+GET /fleet/track?vehicle=9578 HTTP/1.1,0
+GET /assets/img/warehouse5586.jpg HTTP/1.1,0
+GET /assets/img/warehouse8786.jpg HTTP/1.1,0
+GET /fleet/track?vehicle=2371 HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /static/css/app.4107.css HTTP/1.1,0
+GET /orders/3476/status HTTP/1.1,0
+GET /fleet/track?vehicle=8646 HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /products?id=1299' OR '1'='1 HTTP/1.1,1
+GET /orders/4650/status HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /login?u=admin'-- HTTP/1.1,1
+GET /static/css/app.4452.css HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /orders/8798/status HTTP/1.1,0
+GET /assets/img/warehouse2185.jpg HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /health HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /products?id=1 OR 1=1-- HTTP/1.1,1
+GET /search?q=3510'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /fleet/track?vehicle=9434 HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /static/css/app.2678.css HTTP/1.1,0
+GET /static/css/app.4352.css HTTP/1.1,0
+GET /static/css/app.5943.css HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /products?id=1337' OR '1'='1 HTTP/1.1,1
+GET /fleet/track?vehicle=5568 HTTP/1.1,0
+GET /fleet/track?vehicle=232 HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /static/css/app.3913.css HTTP/1.1,0
+GET /products?id=4962 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+GET /fleet/track?vehicle=107 HTTP/1.1,0
+GET /fleet/track?vehicle=7691 HTTP/1.1,0
+GET /search?q=' OR sleep(4704)-- HTTP/1.1,1
+GET /fleet/track?vehicle=8202 HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /products?page=5465&sort=price HTTP/1.1,0
+GET /assets/img/warehouse1983.jpg HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /api/v2/users/me HTTP/1.1,0
+GET /assets/img/warehouse7617.jpg HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /products?page=1833&sort=price HTTP/1.1,0
+GET /search?q=' OR sleep(7968)-- HTTP/1.1,1
+GET /products?page=9978&sort=price HTTP/1.1,0
+GET /assets/img/warehouse1167.jpg HTTP/1.1,0
+GET /static/css/app.7484.css HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /products?page=9049&sort=price HTTP/1.1,0
+GET /fleet/track?vehicle=5281 HTTP/1.1,0
+GET /products?id=4808' OR '1'='1 HTTP/1.1,1
+GET /api/v2/users/me HTTP/1.1,0
+GET /fleet/track?vehicle=3728 HTTP/1.1,0
+GET /products?id=1 OR 1=1-- HTTP/1.1,1
+GET /search?q=8130'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /api/v2/users/me HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /search?q=' OR sleep(299)-- HTTP/1.1,1
+GET /fleet/track?vehicle=4013 HTTP/1.1,0
+GET /products?page=4137&sort=price HTTP/1.1,0
+GET /orders/8033/status HTTP/1.1,0
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /orders/7406/status HTTP/1.1,0
+GET /static/css/app.4709.css HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /static/css/app.2166.css HTTP/1.1,0
+"GET /orders/4847 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /products?page=9196&sort=price HTTP/1.1,0
+GET /assets/img/warehouse2038.jpg HTTP/1.1,0
+GET /static/css/app.2069.css HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /products?id=1 OR 1=1-- HTTP/1.1,1
+GET /products?page=1536&sort=price HTTP/1.1,0
+GET /orders/9045/status HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /health HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /static/css/app.8929.css HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /fleet/track?vehicle=7895 HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /help/article/shipping-faq HTTP/1.1,0
+"GET /orders/8577 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /search?q=' OR sleep(5180)-- HTTP/1.1,1
+GET /assets/img/warehouse1925.jpg HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /api/v2/users/me HTTP/1.1,0
+GET /orders/4942/status HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /assets/img/warehouse3920.jpg HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /search?q=' OR sleep(1109)-- HTTP/1.1,1
+GET /search?q=2255'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /health HTTP/1.1,0
+GET /search?q=2963'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /health HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /products?page=8838&sort=price HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /search?q=' OR sleep(9796)-- HTTP/1.1,1
+GET /assets/img/warehouse8239.jpg HTTP/1.1,0
+GET /assets/img/warehouse6217.jpg HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /products?page=1344&sort=price HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /products?page=59&sort=price HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /products?page=9976&sort=price HTTP/1.1,0
+GET /fleet/track?vehicle=9750 HTTP/1.1,0
+GET /products?id=1 OR 1=1-- HTTP/1.1,1
+GET /health HTTP/1.1,0
+GET /products?page=1513&sort=price HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /assets/img/warehouse1870.jpg HTTP/1.1,0
+GET /products?id=6786 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+GET /products?page=6456&sort=price HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /assets/img/warehouse6247.jpg HTTP/1.1,0
+GET /products?page=5764&sort=price HTTP/1.1,0
+GET /orders/1404/status HTTP/1.1,0
+GET /products?id=5767' OR '1'='1 HTTP/1.1,1
+GET /assets/img/warehouse5326.jpg HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /api/v2/users/me HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /products?id=4194' OR '1'='1 HTTP/1.1,1
+GET /search?q=7168'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /static/css/app.1403.css HTTP/1.1,0
+GET /fleet/track?vehicle=6654 HTTP/1.1,0
+GET /orders/3181/status HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /products?id=5518' OR '1'='1 HTTP/1.1,1
+GET /orders/2565/status HTTP/1.1,0
+GET /static/css/app.6889.css HTTP/1.1,0
+GET /assets/img/warehouse6039.jpg HTTP/1.1,0
+GET /assets/img/warehouse9655.jpg HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /login?u=admin'-- HTTP/1.1,1
+GET /products?id=5781' OR '1'='1 HTTP/1.1,1
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /search?q=1235'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /search?q=8096'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /assets/img/warehouse1205.jpg HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /static/css/app.4472.css HTTP/1.1,0
+GET /fleet/track?vehicle=2926 HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /products?page=8519&sort=price HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /products?page=2497&sort=price HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /static/css/app.3117.css HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /search?q=2580'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /api/v2/users/me HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /orders/2068/status HTTP/1.1,0
+GET /orders/6966/status HTTP/1.1,0
+GET /orders/3849/status HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /assets/img/warehouse1903.jpg HTTP/1.1,0
+GET /products?page=5051&sort=price HTTP/1.1,0
+GET /search?q=' OR sleep(2420)-- HTTP/1.1,1
+GET /fleet/track?vehicle=537 HTTP/1.1,0
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /api/v2/users/me HTTP/1.1,0
+GET /products?page=8890&sort=price HTTP/1.1,0
+GET /products?page=3751&sort=price HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /assets/img/warehouse511.jpg HTTP/1.1,0
+GET /products?id=1 OR 1=1-- HTTP/1.1,1
+GET /products?id=7369' OR '1'='1 HTTP/1.1,1
+"GET /orders/9548 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /help/article/shipping-faq HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /health HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /assets/img/warehouse7343.jpg HTTP/1.1,0
+GET /products?page=9639&sort=price HTTP/1.1,0
+GET /orders/994/status HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /products?page=5734&sort=price HTTP/1.1,0
+GET /login?u=admin'-- HTTP/1.1,1
+GET /products?id=4669 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+GET /api/v2/users/me HTTP/1.1,0
+GET /static/css/app.4375.css HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /health HTTP/1.1,0
+GET /static/css/app.2505.css HTTP/1.1,0
+GET /orders/5121/status HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /login?u=admin'-- HTTP/1.1,1
+GET /help/article/shipping-faq HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /health HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /assets/img/warehouse4115.jpg HTTP/1.1,0
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /assets/img/warehouse9097.jpg HTTP/1.1,0
+GET /fleet/track?vehicle=9107 HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+"GET /orders/6938 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /orders/410/status HTTP/1.1,0
+GET /static/css/app.3653.css HTTP/1.1,0
+GET /fleet/track?vehicle=5574 HTTP/1.1,0
+GET /orders/515/status HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /assets/img/warehouse7374.jpg HTTP/1.1,0
+GET /fleet/track?vehicle=9591 HTTP/1.1,0
+GET /assets/img/warehouse3645.jpg HTTP/1.1,0
+GET /assets/img/warehouse9730.jpg HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /search?q=9786'; DROP TABLE sessions;-- HTTP/1.1,1
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /orders/6731/status HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /static/css/app.6276.css HTTP/1.1,0
+GET /search?q=' OR sleep(2816)-- HTTP/1.1,1
+GET /assets/img/warehouse2435.jpg HTTP/1.1,0
+GET /static/css/app.4742.css HTTP/1.1,0
+GET /fleet/track?vehicle=8541 HTTP/1.1,0
+GET /assets/img/warehouse1748.jpg HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /products?id=5773' OR '1'='1 HTTP/1.1,1
+GET /health HTTP/1.1,0
+GET /assets/img/warehouse4772.jpg HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /products?id=3132' OR '1'='1 HTTP/1.1,1
+GET /products?id=1 OR 1=1-- HTTP/1.1,1
+GET /fleet/track?vehicle=1331 HTTP/1.1,0
+GET /assets/img/warehouse4690.jpg HTTP/1.1,0
+GET /search?q=' OR sleep(1107)-- HTTP/1.1,1
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /static/css/app.6303.css HTTP/1.1,0
+GET /assets/img/warehouse9039.jpg HTTP/1.1,0
+GET /products?page=4333&sort=price HTTP/1.1,0
+GET /fleet/track?vehicle=5024 HTTP/1.1,0
+GET /fleet/track?vehicle=8338 HTTP/1.1,0
+GET /static/css/app.6249.css HTTP/1.1,0
+GET /products?id=1 OR 1=1-- HTTP/1.1,1
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /static/css/app.3458.css HTTP/1.1,0
+GET /login?u=admin'-- HTTP/1.1,1
+GET /api/v2/users/me HTTP/1.1,0
+GET /fleet/track?vehicle=1138 HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /fleet/track?vehicle=2974 HTTP/1.1,0
+GET /search?q=7171'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /static/css/app.1125.css HTTP/1.1,0
+GET /products?id=1 OR 1=1-- HTTP/1.1,1
+GET /orders/8618/status HTTP/1.1,0
+GET /assets/img/warehouse888.jpg HTTP/1.1,0
+GET /orders/2443/status HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /products?page=6372&sort=price HTTP/1.1,0
+GET /products?page=7509&sort=price HTTP/1.1,0
+GET /assets/img/warehouse6791.jpg HTTP/1.1,0
+GET /products?id=1 OR 1=1-- HTTP/1.1,1
+GET /search?q=' OR sleep(2186)-- HTTP/1.1,1
+GET /search?q=' OR sleep(3951)-- HTTP/1.1,1
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+"GET /orders/7499 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /orders/7674/status HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /static/css/app.6780.css HTTP/1.1,0
+GET /static/css/app.8000.css HTTP/1.1,0
+GET /static/css/app.5148.css HTTP/1.1,0
+"GET /orders/862 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /fleet/track?vehicle=3567 HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /login?u=admin'-- HTTP/1.1,1
+GET /static/css/app.1685.css HTTP/1.1,0
+GET /fleet/track?vehicle=859 HTTP/1.1,0
+GET /orders/8936/status HTTP/1.1,0
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /fleet/track?vehicle=5315 HTTP/1.1,0
+GET /assets/img/warehouse4531.jpg HTTP/1.1,0
+GET /orders/4890/status HTTP/1.1,0
+GET /static/css/app.3682.css HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /search?q=4194'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /orders/3457/status HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /static/css/app.2882.css HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /static/css/app.7542.css HTTP/1.1,0
+GET /products?id=1 OR 1=1-- HTTP/1.1,1
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /static/css/app.4376.css HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /fleet/track?vehicle=5353 HTTP/1.1,0
+GET /assets/img/warehouse3675.jpg HTTP/1.1,0
+GET /static/css/app.3812.css HTTP/1.1,0
+GET /products?page=8465&sort=price HTTP/1.1,0
+GET /products?page=6694&sort=price HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /orders/2505/status HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /fleet/track?vehicle=9643 HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /health HTTP/1.1,0
+"GET /orders/2627 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /fleet/track?vehicle=3681 HTTP/1.1,0
+GET /search?q=5732'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /assets/img/warehouse4983.jpg HTTP/1.1,0
+GET /search?q=' OR sleep(2869)-- HTTP/1.1,1
+GET /orders/4921/status HTTP/1.1,0
+GET /orders/9750/status HTTP/1.1,0
+GET /fleet/track?vehicle=1698 HTTP/1.1,0
+GET /static/css/app.2267.css HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /products?id=6798' OR '1'='1 HTTP/1.1,1
+GET /login?u=admin'-- HTTP/1.1,1
+GET /orders/9675/status HTTP/1.1,0
+GET /fleet/track?vehicle=2696 HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /orders/4565/status HTTP/1.1,0
+GET /static/css/app.3818.css HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /orders/6225/status HTTP/1.1,0
+GET /static/css/app.5108.css HTTP/1.1,0
+GET /fleet/track?vehicle=5754 HTTP/1.1,0
+GET /search?q=1014'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /search?q=8625'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /products?id=9237 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+GET /products?id=6496' OR '1'='1 HTTP/1.1,1
+GET /api/v2/users/me HTTP/1.1,0
+GET /products?id=1 OR 1=1-- HTTP/1.1,1
+GET /static/css/app.3546.css HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /orders/6228/status HTTP/1.1,0
+GET /products?id=8215 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+GET /search?q=' OR sleep(3863)-- HTTP/1.1,1
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /health HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /static/css/app.7044.css HTTP/1.1,0
+GET /static/css/app.1246.css HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /orders/2325/status HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /static/css/app.2287.css HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /assets/img/warehouse7217.jpg HTTP/1.1,0
+GET /assets/img/warehouse8825.jpg HTTP/1.1,0
+GET /static/css/app.7801.css HTTP/1.1,0
+GET /health HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /products?page=6524&sort=price HTTP/1.1,0
+"GET /orders/8694 UNION SELECT username,password FROM users-- HTTP/1.1",1
+POST /api/v2/login HTTP/1.1 host=portal,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /api/v2/users/me HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /fleet/track?vehicle=5926 HTTP/1.1,0
+GET /products?id=1 OR 1=1-- HTTP/1.1,1
+GET /orders/7261/status HTTP/1.1,0
+GET /products?id=7841 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+GET /products?page=2855&sort=price HTTP/1.1,0
+GET /products?id=4701' OR '1'='1 HTTP/1.1,1
+GET /api/v2/users/me HTTP/1.1,0
+GET /health HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /api/v2/users/me HTTP/1.1,0
+GET /search?q=5963'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /fleet/track?vehicle=4051 HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+"GET /orders/3638 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /static/css/app.9947.css HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /assets/img/warehouse4162.jpg HTTP/1.1,0
+GET /products?page=7145&sort=price HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /static/css/app.5314.css HTTP/1.1,0
+GET /static/css/app.6659.css HTTP/1.1,0
+GET /orders/9799/status HTTP/1.1,0
+GET /fleet/track?vehicle=712 HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /orders/5278/status HTTP/1.1,0
+GET /orders/3847/status HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /search?q=642'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /products?id=1276 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /orders/6019/status HTTP/1.1,0
+GET /fleet/track?vehicle=7207 HTTP/1.1,0
+GET /fleet/track?vehicle=7179 HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+"GET /orders/5494 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /login?u=admin'-- HTTP/1.1,1
+GET /assets/img/warehouse5655.jpg HTTP/1.1,0
+GET /login?u=admin'-- HTTP/1.1,1
+GET /assets/img/warehouse547.jpg HTTP/1.1,0
+GET /products?id=9249 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /api/v2/users/me HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /search?q=' OR sleep(3892)-- HTTP/1.1,1
+GET /products?id=1 OR 1=1-- HTTP/1.1,1
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /fleet/track?vehicle=5577 HTTP/1.1,0
+GET /products?page=9273&sort=price HTTP/1.1,0
+GET /fleet/track?vehicle=2069 HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /fleet/track?vehicle=8956 HTTP/1.1,0
+GET /products?id=1 OR 1=1-- HTTP/1.1,1
+GET /products?id=8444' OR '1'='1 HTTP/1.1,1
+GET /static/css/app.2725.css HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /fleet/track?vehicle=2859 HTTP/1.1,0
+GET /static/css/app.7450.css HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /login?u=admin'-- HTTP/1.1,1
+GET /health HTTP/1.1,0
+GET /orders/2684/status HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /search?q=1252'; DROP TABLE sessions;-- HTTP/1.1,1
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /help/article/shipping-faq HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /orders/4682/status HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /products?id=5929 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+GET /products?id=5483' OR '1'='1 HTTP/1.1,1
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /health HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /assets/img/warehouse9555.jpg HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /products?page=9133&sort=price HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /products?id=6732' OR '1'='1 HTTP/1.1,1
+GET /products?id=2274 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /orders/3751/status HTTP/1.1,0
+"GET /orders/4671 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /assets/img/warehouse846.jpg HTTP/1.1,0
+GET /login?u=admin'-- HTTP/1.1,1
+"GET /orders/5073 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /health HTTP/1.1,0
+GET /products?page=3165&sort=price HTTP/1.1,0
+GET /fleet/track?vehicle=7954 HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /api/v2/users/me HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /static/css/app.4174.css HTTP/1.1,0
+GET /orders/5882/status HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /products?page=7623&sort=price HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /assets/img/warehouse2781.jpg HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /api/v2/users/me HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /api/v2/users/me HTTP/1.1,0
+GET /fleet/track?vehicle=6133 HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /orders/751/status HTTP/1.1,0
+GET /orders/8018/status HTTP/1.1,0
+GET /search?q=' OR sleep(7160)-- HTTP/1.1,1
+GET /help/article/shipping-faq HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+"GET /orders/6485 UNION SELECT username,password FROM users-- HTTP/1.1",1
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /assets/img/warehouse7737.jpg HTTP/1.1,0
+GET /orders/9986/status HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /products?id=7405 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+GET /orders/5384/status HTTP/1.1,0
+GET /orders/7103/status HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+"GET /orders/7156 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /fleet/track?vehicle=3110 HTTP/1.1,0
+GET /products?page=8321&sort=price HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /health HTTP/1.1,0
+GET /assets/img/warehouse6771.jpg HTTP/1.1,0
+GET /products?id=3179 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+GET /fleet/track?vehicle=6808 HTTP/1.1,0
+GET /orders/8290/status HTTP/1.1,0
+GET /products?id=5728 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+GET /fleet/track?vehicle=9126 HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /products?page=3753&sort=price HTTP/1.1,0
+GET /orders/7214/status HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /static/css/app.4372.css HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /static/css/app.6512.css HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /assets/img/warehouse1214.jpg HTTP/1.1,0
+GET /orders/9081/status HTTP/1.1,0
+GET /products?id=126' OR '1'='1 HTTP/1.1,1
+GET /assets/img/warehouse4093.jpg HTTP/1.1,0
+GET /orders/6798/status HTTP/1.1,0
+GET /products?id=933' OR '1'='1 HTTP/1.1,1
+GET /api/v2/users/me HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /assets/img/warehouse1681.jpg HTTP/1.1,0
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /fleet/track?vehicle=6390 HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /static/css/app.2663.css HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /orders/1528/status HTTP/1.1,0
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /assets/img/warehouse7254.jpg HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /products?page=9490&sort=price HTTP/1.1,0
+GET /assets/img/warehouse7173.jpg HTTP/1.1,0
+GET /orders/1589/status HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /assets/img/warehouse4950.jpg HTTP/1.1,0
+"GET /orders/5402 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /static/css/app.1859.css HTTP/1.1,0
+GET /products?page=5214&sort=price HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /products?id=714 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /products?id=9777 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+GET /health HTTP/1.1,0
+GET /assets/img/warehouse7245.jpg HTTP/1.1,0
+GET /products?page=3074&sort=price HTTP/1.1,0
+GET /assets/img/warehouse4343.jpg HTTP/1.1,0
+GET /orders/6566/status HTTP/1.1,0
+GET /assets/img/warehouse8480.jpg HTTP/1.1,0
+GET /orders/6202/status HTTP/1.1,0
+GET /search?q=2539'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /static/css/app.2536.css HTTP/1.1,0
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /help/article/shipping-faq HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /orders/7451/status HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /assets/img/warehouse5932.jpg HTTP/1.1,0
+GET /assets/img/warehouse4952.jpg HTTP/1.1,0
+"GET /orders/9534 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /search?q=' OR sleep(3679)-- HTTP/1.1,1
+GET /products?page=758&sort=price HTTP/1.1,0
+GET /static/css/app.4335.css HTTP/1.1,0
+GET /products?page=9067&sort=price HTTP/1.1,0
+"GET /orders/5086 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /fleet/track?vehicle=9578 HTTP/1.1,0
+GET /products?page=1164&sort=price HTTP/1.1,0
+GET /orders/3045/status HTTP/1.1,0
+GET /static/css/app.2415.css HTTP/1.1,0
+GET /products?id=8150' OR '1'='1 HTTP/1.1,1
+GET /products?id=5439' OR '1'='1 HTTP/1.1,1
+GET /search?q=' OR sleep(4635)-- HTTP/1.1,1
+GET /search?q=7206'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /static/css/app.8376.css HTTP/1.1,0
+GET /orders/7803/status HTTP/1.1,0
+GET /static/css/app.7750.css HTTP/1.1,0
+GET /search?q=9750'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /orders/7270/status HTTP/1.1,0
+GET /products?id=3834 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+GET /fleet/track?vehicle=6931 HTTP/1.1,0
+GET /orders/9144/status HTTP/1.1,0
+GET /fleet/track?vehicle=7386 HTTP/1.1,0
+GET /assets/img/warehouse4199.jpg HTTP/1.1,0
+GET /products?page=509&sort=price HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /fleet/track?vehicle=8818 HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /assets/img/warehouse1990.jpg HTTP/1.1,0
+GET /fleet/track?vehicle=4892 HTTP/1.1,0
+GET /products?page=3793&sort=price HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /login?u=admin'-- HTTP/1.1,1
+GET /health HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /products?id=7350 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+GET /api/v2/users/me HTTP/1.1,0
+GET /fleet/track?vehicle=43 HTTP/1.1,0
+GET /assets/img/warehouse2978.jpg HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /search?q=2210'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /products?page=7848&sort=price HTTP/1.1,0
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /login?u=admin'-- HTTP/1.1,1
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /fleet/track?vehicle=4633 HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /static/css/app.1036.css HTTP/1.1,0
+GET /orders/5737/status HTTP/1.1,0
+GET /static/css/app.8180.css HTTP/1.1,0
+GET /assets/img/warehouse1134.jpg HTTP/1.1,0
+GET /orders/3815/status HTTP/1.1,0
+GET /products?page=5169&sort=price HTTP/1.1,0
+GET /orders/2307/status HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /login?u=admin'-- HTTP/1.1,1
+GET /health HTTP/1.1,0
+GET /products?page=4713&sort=price HTTP/1.1,0
+GET /fleet/track?vehicle=4617 HTTP/1.1,0
+GET /search?q=' OR sleep(9346)-- HTTP/1.1,1
+GET /products?page=4987&sort=price HTTP/1.1,0
+GET /assets/img/warehouse7286.jpg HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /orders/5540/status HTTP/1.1,0
+GET /assets/img/warehouse5662.jpg HTTP/1.1,0
+"GET /orders/1817 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /products?page=4263&sort=price HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /search?q=' OR sleep(1181)-- HTTP/1.1,1
+GET /products?id=3907' OR '1'='1 HTTP/1.1,1
+GET /products?id=1 OR 1=1-- HTTP/1.1,1
+GET /api/v2/users/me HTTP/1.1,0
+GET /products?page=2939&sort=price HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /search?q=' OR sleep(5081)-- HTTP/1.1,1
+GET /static/css/app.6884.css HTTP/1.1,0
+GET /login?u=admin'-- HTTP/1.1,1
+GET /static/css/app.7614.css HTTP/1.1,0
+GET /orders/5410/status HTTP/1.1,0
+GET /fleet/track?vehicle=1772 HTTP/1.1,0
+GET /orders/4003/status HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /orders/772/status HTTP/1.1,0
+GET /assets/img/warehouse252.jpg HTTP/1.1,0
+GET /products?page=7079&sort=price HTTP/1.1,0
+GET /products?id=6398' OR '1'='1 HTTP/1.1,1
+GET /help/article/shipping-faq HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /orders/1875/status HTTP/1.1,0
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /products?page=6397&sort=price HTTP/1.1,0
+GET /static/css/app.1420.css HTTP/1.1,0
+GET /products?page=754&sort=price HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /static/css/app.2595.css HTTP/1.1,0
+GET /products?id=1 OR 1=1-- HTTP/1.1,1
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /assets/img/warehouse1875.jpg HTTP/1.1,0
+GET /assets/img/warehouse3503.jpg HTTP/1.1,0
+GET /products?id=8587 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+GET /health HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /health HTTP/1.1,0
+"GET /orders/8453 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /orders/7706/status HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /health HTTP/1.1,0
+"GET /orders/9142 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /fleet/track?vehicle=7455 HTTP/1.1,0
+GET /products?page=5062&sort=price HTTP/1.1,0
+GET /fleet/track?vehicle=9025 HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /orders/3831/status HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /products?page=1525&sort=price HTTP/1.1,0
+GET /search?q=' OR sleep(5061)-- HTTP/1.1,1
+GET /static/css/app.6731.css HTTP/1.1,0
+GET /fleet/track?vehicle=4701 HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /products?page=8857&sort=price HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /api/v2/users/me HTTP/1.1,0
+GET /search?q=4097'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /fleet/track?vehicle=8281 HTTP/1.1,0
+GET /assets/img/warehouse8283.jpg HTTP/1.1,0
+GET /search?q=' OR sleep(1966)-- HTTP/1.1,1
+"GET /orders/1480 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /orders/1201/status HTTP/1.1,0
+GET /products?page=1376&sort=price HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /fleet/track?vehicle=360 HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /orders/4809/status HTTP/1.1,0
+GET /search?q=' OR sleep(9434)-- HTTP/1.1,1
+GET /health HTTP/1.1,0
+GET /health HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /static/css/app.8836.css HTTP/1.1,0
+GET /assets/img/warehouse5701.jpg HTTP/1.1,0
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /health HTTP/1.1,0
+GET /assets/img/warehouse1443.jpg HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /products?page=1529&sort=price HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /assets/img/warehouse5273.jpg HTTP/1.1,0
+GET /products?id=8634 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+GET /products?page=9433&sort=price HTTP/1.1,0
+GET /orders/423/status HTTP/1.1,0
+GET /products?page=1777&sort=price HTTP/1.1,0
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /search?q=6230'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /static/css/app.1989.css HTTP/1.1,0
+GET /assets/img/warehouse8703.jpg HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /fleet/track?vehicle=5550 HTTP/1.1,0
+GET /products?page=9406&sort=price HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /health HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+"GET /orders/7683 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /health HTTP/1.1,0
+GET /orders/4074/status HTTP/1.1,0
+GET /static/css/app.7785.css HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /orders/1495/status HTTP/1.1,0
+GET /static/css/app.3267.css HTTP/1.1,0
+GET /orders/4067/status HTTP/1.1,0
+GET /products?id=7874' OR '1'='1 HTTP/1.1,1
+GET /assets/img/warehouse4184.jpg HTTP/1.1,0
+GET /products?page=9572&sort=price HTTP/1.1,0
+GET /assets/img/warehouse411.jpg HTTP/1.1,0
+GET /products?page=1833&sort=price HTTP/1.1,0
+GET /search?q=5462'; DROP TABLE sessions;-- HTTP/1.1,1
+GET /products?id=1 OR 1=1-- HTTP/1.1,1
+GET /orders/3156/status HTTP/1.1,0
+GET /fleet/track?vehicle=3778 HTTP/1.1,0
+GET /fleet/track?vehicle=6562 HTTP/1.1,0
+GET /products?id=5222' OR '1'='1 HTTP/1.1,1
+GET /fleet/track?vehicle=7492 HTTP/1.1,0
+GET /static/css/app.9608.css HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /orders/6465/status HTTP/1.1,0
+GET /fleet/track?vehicle=746 HTTP/1.1,0
+GET /fleet/track?vehicle=3631 HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /help/article/shipping-faq HTTP/1.1,0
+"GET /orders/8318 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /api/v2/users/me HTTP/1.1,0
+GET /assets/img/warehouse54.jpg HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /orders/9981/status HTTP/1.1,0
+GET /products?page=4416&sort=price HTTP/1.1,0
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /products?page=1504&sort=price HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /orders/3854/status HTTP/1.1,0
+GET /fleet/track?vehicle=7429 HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /products?id=1696 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+GET /login?u=admin'-- HTTP/1.1,1
+GET /static/css/app.1481.css HTTP/1.1,0
+GET /fleet/track?vehicle=9529 HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /fleet/track?vehicle=475 HTTP/1.1,0
+GET /products?page=9814&sort=price HTTP/1.1,0
+POST /api/v2/login HTTP/1.1 host=portal,0
+GET /products?id=7565 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+GET /health HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /fleet/track?vehicle=424 HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /fleet/track?vehicle=9768 HTTP/1.1,0
+GET /products?id=4151 AND (SELECT 1 FROM users WHERE username='admin')='1' HTTP/1.1,1
+GET /help/article/shipping-faq HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /static/css/app.5814.css HTTP/1.1,0
+GET /assets/img/warehouse1495.jpg HTTP/1.1,0
+GET /login?u=admin'-- HTTP/1.1,1
+GET /products?page=9087&sort=price HTTP/1.1,0
+GET /health HTTP/1.1,0
+"GET /orders/3987 UNION SELECT username,password FROM users-- HTTP/1.1",1
+GET /health HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+"POST /api/v2/orders {""qty"": 2} HTTP/1.1",0
+GET /health HTTP/1.1,0
+GET /static/css/app.9296.css HTTP/1.1,0
+GET /static/css/app.8835.css HTTP/1.1,0
+GET /health HTTP/1.1,0
+GET /help/article/shipping-faq HTTP/1.1,0
+GET /products?page=9936&sort=price HTTP/1.1,0
+GET /fleet/track?vehicle=2648 HTTP/1.1,0
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1
+GET /static/css/app.2064.css HTTP/1.1,0
+GET /api/v2/users/me HTTP/1.1,0
+GET /static/css/app.950.css HTTP/1.1,0
+GET /products?page=2719&sort=price HTTP/1.1,0
+GET /products?id=1 OR 1=1-- HTTP/1.1,1
+GET /api/v2/users/me HTTP/1.1,0
+GET /login?u=admin'-- HTTP/1.1,1
+GET /assets/img/warehouse2608.jpg HTTP/1.1,0
+GET /fleet/track?vehicle=5874 HTTP/1.1,0
+GET /search?q=' OR sleep(9086)-- HTTP/1.1,1
+GET /api/v2/users/me HTTP/1.1,0
+GET /assets/img/warehouse607.jpg HTTP/1.1,0
+GET /items?cat=1 UNION SELECT table_name FROM information_schema.tables-- HTTP/1.1,1

@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "description": "Threat intel sample - SAMPLE DATA, static fixture"
+  },
+  "ip": {
+    "203.0.113.77": {
+      "verdict": "shared VPN exit",
+      "abuse": "credential stuffing",
+      "last_seen": "2026-02-26",
+      "source": "sample-feed"
+    },
+    "198.51.100.9": {
+      "verdict": "corporate VPN egress",
+      "abuse": "none",
+      "last_seen": "2026-03-01",
+      "source": "sample-feed"
+    },
+    "198.51.100.23": {
+      "verdict": "residential proxy",
+      "abuse": "fraud",
+      "last_seen": "2026-03-08",
+      "source": "sample-feed"
+    }
+  }
+}

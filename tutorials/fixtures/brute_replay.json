@@ -1,0 +1,90 @@
+{
+  "_meta": {
+    "description": "SCN-BRUTE-001 replay - SAMPLE DATA",
+    "note": "4 fails a.rowe, 4 fails m.silva, success m.silva, forward-all rule"
+  },
+  "events": [
+    {
+      "event_class": "authentication",
+      "observed_at": "2026-03-10T08:00:00+00:00",
+      "source_system": "twin",
+      "user": "a.rowe@meridian-logistics.example",
+      "source_ip": "203.0.113.77",
+      "outcome": "failed"
+    },
+    {
+      "event_class": "authentication",
+      "observed_at": "2026-03-10T08:00:20+00:00",
+      "source_system": "twin",
+      "user": "a.rowe@meridian-logistics.example",
+      "source_ip": "203.0.113.77",
+      "outcome": "failed"
+    },
+    {
+      "event_class": "authentication",
+      "observed_at": "2026-03-10T08:00:40+00:00",
+      "source_system": "twin",
+      "user": "a.rowe@meridian-logistics.example",
+      "source_ip": "203.0.113.77",
+      "outcome": "failed"
+    },
+    {
+      "event_class": "authentication",
+      "observed_at": "2026-03-10T08:01:00+00:00",
+      "source_system": "twin",
+      "user": "a.rowe@meridian-logistics.example",
+      "source_ip": "203.0.113.77",
+      "outcome": "failed"
+    },
+    {
+      "event_class": "authentication",
+      "observed_at": "2026-03-10T08:01:30+00:00",
+      "source_system": "twin",
+      "user": "m.silva@meridian-logistics.example",
+      "source_ip": "203.0.113.77",
+      "outcome": "failed"
+    },
+    {
+      "event_class": "authentication",
+      "observed_at": "2026-03-10T08:01:50+00:00",
+      "source_system": "twin",
+      "user": "m.silva@meridian-logistics.example",
+      "source_ip": "203.0.113.77",
+      "outcome": "failed"
+    },
+    {
+      "event_class": "authentication",
+      "observed_at": "2026-03-10T08:02:10+00:00",
+      "source_system": "twin",
+      "user": "m.silva@meridian-logistics.example",
+      "source_ip": "203.0.113.77",
+      "outcome": "failed"
+    },
+    {
+      "event_class": "authentication",
+      "observed_at": "2026-03-10T08:02:30+00:00",
+      "source_system": "twin",
+      "user": "m.silva@meridian-logistics.example",
+      "source_ip": "203.0.113.77",
+      "outcome": "failed"
+    },
+    {
+      "event_class": "authentication",
+      "observed_at": "2026-03-10T08:03:00+00:00",
+      "source_system": "twin",
+      "user": "m.silva@meridian-logistics.example",
+      "source_ip": "203.0.113.77",
+      "outcome": "success"
+    },
+    {
+      "event_class": "process",
+      "observed_at": "2026-03-10T08:03:20+00:00",
+      "source_system": "twin",
+      "user": "m.silva@meridian-logistics.example",
+      "outcome": "success",
+      "attributes": {
+        "rule": "forward-all"
+      }
+    }
+  ]
+}

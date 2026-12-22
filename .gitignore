@@ -1,0 +1,19 @@
+# dependencies & build output
+node_modules/
+dist/
+*.local
+
+# python
+__pycache__/
+.venv/
+*.pyc
+.pytest_cache/
+
+# secrets & local env
+.env
+.env.*
+
+# editor noise
+.vscode/
+.idea/
+.DS_Store

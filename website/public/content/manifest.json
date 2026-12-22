@@ -1,0 +1,228 @@
+{
+  "version": "1.0.0",
+  "series": "Sentinel Agents \u2014 Building AI-Native Cybersecurity Operations",
+  "items": [
+    {
+      "id": "book-main",
+      "type": "book",
+      "title": "Sentinel Agents \u2014 Main Book",
+      "description": "The complete ten-chapter main book, readable online with chapter navigation.",
+      "category": "book",
+      "tags": [
+        "book",
+        "draft edition",
+        "SOC",
+        "agentic AI"
+      ],
+      "href": "/books/main",
+      "seeded": true
+    },
+    {
+      "id": "book-workbook",
+      "type": "book",
+      "title": "Sentinel Agents Companion Workbook",
+      "description": "Ten hands-on labs, worksheets, debugging challenges, and complete answer keys with interactive checklists.",
+      "category": "book",
+      "tags": [
+        "workbook",
+        "labs",
+        "answer keys"
+      ],
+      "href": "/books/workbook",
+      "seeded": true
+    },
+    {
+      "id": "pdf-main",
+      "type": "pdf",
+      "title": "Main Book (PDF download)",
+      "description": "The polished PDF edition of the Main Book \u2014 59 pages, figures, listings, key-concept boxes.",
+      "category": "pdf",
+      "tags": [
+        "pdf",
+        "download"
+      ],
+      "src": "content/books/main-book.pdf",
+      "seeded": true
+    },
+    {
+      "id": "pdf-workbook",
+      "type": "pdf",
+      "title": "Companion Workbook (PDF download)",
+      "description": "The polished PDF edition of the Companion Workbook \u2014 labs, rubrics, answer keys.",
+      "category": "pdf",
+      "tags": [
+        "pdf",
+        "download"
+      ],
+      "src": "content/books/companion-workbook.pdf",
+      "seeded": true
+    },
+    {
+      "id": "tut-index",
+      "type": "tutorial",
+      "title": "Tutorial series (Parts 0\u20138)",
+      "description": "The sentinel-ops engineering tutorials with syntax-highlighted code and verification steps.",
+      "category": "tutorial",
+      "tags": [
+        "python",
+        "fastapi",
+        "agent"
+      ],
+      "href": "/tutorials",
+      "seeded": true
+    },
+    {
+      "id": "comic-alert-fatigue",
+      "type": "comic",
+      "title": "Comic \u2014 Alert Fatigue",
+      "description": "Thousands of asks, one finite team, and the one alert that matters.",
+      "category": "comic",
+      "tags": [
+        "cartoon",
+        "mental model"
+      ],
+      "src": "content/comics/cartoon-alert-fatigue.png",
+      "seeded": true
+    },
+    {
+      "id": "comic-agent-intern",
+      "type": "comic",
+      "title": "Comic \u2014 The Agent Intern",
+      "description": "An eager robot intern on a safety leash: agency with boundaries.",
+      "category": "comic",
+      "tags": [
+        "cartoon",
+        "guardrails"
+      ],
+      "src": "content/comics/cartoon-agent-intern.png",
+      "seeded": true
+    },
+    {
+      "id": "comic-prompt-injection",
+      "type": "comic",
+      "title": "Comic \u2014 Prompt Injection",
+      "description": "The gremlin in the envelope: anyone who writes text your agent reads can instruct it.",
+      "category": "comic",
+      "tags": [
+        "cartoon",
+        "security"
+      ],
+      "src": "content/comics/cartoon-prompt-injection.png",
+      "seeded": true
+    },
+    {
+      "id": "comic-context-juggling",
+      "type": "comic",
+      "title": "Comic \u2014 Context Juggling",
+      "description": "The fixed-size whiteboard of the context window, and what gets dropped.",
+      "category": "comic",
+      "tags": [
+        "cartoon",
+        "LLM"
+      ],
+      "src": "content/comics/cartoon-context-juggling.png",
+      "seeded": true
+    },
+    {
+      "id": "comic-twin-lab",
+      "type": "comic",
+      "title": "Comic \u2014 The Twin Lab",
+      "description": "A storm in a glass jar: real lightning behavior, zero weather damage.",
+      "category": "comic",
+      "tags": [
+        "cartoon",
+        "digital twin"
+      ],
+      "src": "content/comics/cartoon-twin-lab.png",
+      "seeded": true
+    },
+    {
+      "id": "comic-handshake",
+      "type": "comic",
+      "title": "Comic \u2014 Human\u2013AI Handshake",
+      "description": "The partnership: the robot brings tireless reading; the human brings judgment.",
+      "category": "comic",
+      "tags": [
+        "cartoon",
+        "HITL"
+      ],
+      "src": "content/comics/cartoon-human-ai-handshake.png",
+      "seeded": true
+    },
+    {
+      "id": "fig-architecture",
+      "type": "comic",
+      "title": "Diagram \u2014 Sentinel Reference Architecture",
+      "description": "Seven layers, two journeys: signals climb, feedback descends.",
+      "category": "diagram",
+      "tags": [
+        "architecture"
+      ],
+      "src": "content/comics/fig-reference-architecture.png",
+      "seeded": true
+    },
+    {
+      "id": "fig-sentinel-loop",
+      "type": "comic",
+      "title": "Diagram \u2014 The Sentinel Loop",
+      "description": "Observe, Triage, Decide, Act, Learn \u2014 one rhythm for humans and agents.",
+      "category": "diagram",
+      "tags": [
+        "loop"
+      ],
+      "src": "content/comics/fig-sentinel-loop.png",
+      "seeded": true
+    },
+    {
+      "id": "fig-safety-ladder",
+      "type": "comic",
+      "title": "Diagram \u2014 The Safety Ladder",
+      "description": "Five levels from read-only to audited autonomy, climbed with evidence.",
+      "category": "diagram",
+      "tags": [
+        "guardrails"
+      ],
+      "src": "content/comics/fig-safety-ladder.png",
+      "seeded": true
+    },
+    {
+      "id": "video-demo",
+      "type": "video",
+      "title": "Sample video \u2014 The Sentinel Loop (demo)",
+      "description": "A generated sample demo card for the series (marked sample data). Replace with your own walkthroughs via the uploader.",
+      "category": "video",
+      "tags": [
+        "video",
+        "sample data"
+      ],
+      "src": "content/videos/sentinel-loop-demo.mp4",
+      "seeded": true
+    },
+    {
+      "id": "story-tuesday",
+      "type": "story",
+      "title": "War story \u2014 The Tuesday the Queue Broke",
+      "description": "4,000 duplicates, eleven lost hours, and the requirement that started the Triage Agent. (Sample story)",
+      "category": "story",
+      "tags": [
+        "war story",
+        "sample data"
+      ],
+      "src": "content/stories/story-tuesday-queue.json",
+      "seeded": true
+    },
+    {
+      "id": "story-leaked-key",
+      "type": "story",
+      "title": "War story \u2014 Forty-Three Minutes",
+      "description": "A leaked API key, an evidence pack, and a three-minute approval. (Sample story)",
+      "category": "story",
+      "tags": [
+        "war story",
+        "sample data"
+      ],
+      "src": "content/stories/story-leaked-key.json",
+      "seeded": true
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "story-tuesday-queue",
+  "title": "The Tuesday the Queue Broke",
+  "setting": "Meridian Logistics SOC \u00b7 sample war story",
+  "relatedChapter": "Chapter 1 \u2014 The Case for AI-Native Security Operations",
+  "body": [
+    {
+      "heading": "14:02 \u2014 the flood begins",
+      "text": "A misconfigured cloud audit integration starts emitting one suspicious-credential event per nightly backup job: 4,000 duplicates in ninety minutes. The on-call analyst, triaging strictly one by one, closes 214 of them before recognizing the pattern. Alert fatigue has a signature: everything looks the same, so nothing looks wrong."
+    },
+    {
+      "heading": "The hidden real alert",
+      "text": "At 14:31 a genuine alert arrives \u2014 a login to the partner portal from an unfamiliar network, impossible-travel pattern DET-0141 material. It sits behind the duplicates for eleven hours. Nothing in the queue orders by consequence; the queue only orders by arrival."
+    },
+    {
+      "heading": "What the postmortem changed",
+      "text": "The review produced the first requirement that eventually became the Triage Agent's spec: cluster duplicates before any human pays attention, and surface detection-backed outliers above the noise floor. The agent did not exist yet \u2014 but the workflow's failure did, in writing."
+    }
+  ],
+  "lessons": [
+    "A silent, swamped queue and an empty queue look identical on a dashboard \u2014 instrument both.",
+    "Duplicate clustering is the highest-leverage first automation: it protects attention, not decisions.",
+    "Postmortems that produce written requirements beat postmortems that produce blame."
+  ]
+}

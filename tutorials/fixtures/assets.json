@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "description": "Asset inventory sample - SAMPLE DATA"
+  },
+  "assets": [
+    {
+      "asset_id": "DEV-04511",
+      "hostname": "mer-lt-2214",
+      "owner": "j.whitfield@meridian-logistics.example",
+      "role": "fleet-dispatch-laptop",
+      "criticality": "medium",
+      "exposure": [
+        "vpn",
+        "corporate-wifi"
+      ]
+    },
+    {
+      "asset_id": "DEV-03112",
+      "hostname": "mer-lt-1987",
+      "owner": "m.silva@meridian-logistics.example",
+      "role": "warehouse-ops-laptop",
+      "criticality": "medium",
+      "exposure": [
+        "corporate-wifi"
+      ]
+    }
+  ]
+}

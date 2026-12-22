@@ -1,0 +1,86 @@
+# Deploys the Sentinel Agents website to GitHub Pages.
+#
+# Works in BOTH repository layouts without any edits:
+#   1. Monorepo      — this workflow lives at .github/workflows/, site in ./website
+#   2. Website-only  — the website/ folder was copied to the repo root (no ./website)
+#
+# It builds with npm ci (deterministic, lockfile-driven) and injects
+#   VITE_BASE=/<repo-name>/
+# so the built asset URLs, router basename, and content fetches all resolve
+# under the GitHub Pages project-site path.
+
+name: Deploy website to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Allow only one concurrent deployment, and do not cancel in-progress runs.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  # The site base path (repo name), exactly as required by vite.config.ts:
+  #   const base = process.env.VITE_BASE ?? "/";
+  VITE_BASE: /${{ github.event.repository.name }}/
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node with npm caching
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          # matches the lockfile in either layout (monorepo or website-only)
+          cache-dependency-path: "**/package-lock.json"
+
+      - name: Detect app directory (monorepo or website-only)
+        id: app
+        run: |
+          if [ -d "$GITHUB_WORKSPACE/website" ]; then
+            echo "dir=website" >> "$GITHUB_OUTPUT"
+            echo "Building the monorepo's website/ folder"
+          else
+            echo "dir=." >> "$GITHUB_OUTPUT"
+            echo "website/ not found - building the repository root (website-only layout)"
+          fi
+
+      - name: Install dependencies (npm ci)
+        run: npm ci
+        working-directory: ${{ steps.app.outputs.dir }}
+
+      - name: Build (Vite with VITE_BASE injected)
+        run: npm run build
+        working-directory: ${{ steps.app.outputs.dir }}
+
+      - name: SPA fallback for GitHub Pages (index.html -> 404.html)
+        run: cp dist/index.html dist/404.html
+        working-directory: ${{ steps.app.outputs.dir }}
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ steps.app.outputs.dir }}/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

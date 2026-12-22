@@ -1,0 +1,53 @@
+{
+  "_meta": {
+    "description": "Meridian Logistics sample telemetry - SAMPLE DATA for tutorials/labs",
+    "schema": "sentinel-ops/1"
+  },
+  "idp_events": [
+    {
+      "eventId": "idp-88441",
+      "time": "2026-03-10T02:14:51Z",
+      "who": "j.whitfield@meridian-logistics.example",
+      "srcIp": "203.0.113.77",
+      "deviceGuid": "f2c1-4471",
+      "result": "success",
+      "kind": "LOGIN"
+    },
+    {
+      "eventId": "idp-88442",
+      "time": "2026-03-10T02:13:20Z",
+      "who": "j.whitfield@meridian-logistics.example",
+      "srcIp": "198.51.100.9",
+      "deviceGuid": "f2c1-4471",
+      "result": "success",
+      "kind": "LOGIN"
+    },
+    {
+      "eventId": "idp-88500",
+      "time": "2026-03-10T08:03:00Z",
+      "who": "m.silva@meridian-logistics.example",
+      "srcIp": "203.0.113.77",
+      "deviceGuid": "a9d2-7781",
+      "result": "success",
+      "kind": "LOGIN"
+    }
+  ],
+  "firewall_flows": [
+    {
+      "@timestamp": "2026-03-10T02:13:20.000Z",
+      "src": "10.4.2.17",
+      "dst": "203.0.113.77",
+      "action": "allow",
+      "bytes": 48211,
+      "type": "flow"
+    },
+    {
+      "@timestamp": "2026-03-10T08:02:40.000Z",
+      "src": "10.5.9.201",
+      "dst": "203.0.113.77",
+      "action": "allow",
+      "bytes": 15220,
+      "type": "flow"
+    }
+  ]
+}
